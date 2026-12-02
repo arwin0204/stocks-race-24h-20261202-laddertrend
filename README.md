@@ -1,10 +1,24 @@
-# LadderTrend — a slow trend bot for tokenized stocks
+# stocks-race-24h-20261202-laddertrend
+
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/arwin0204/stocks-race-24h-20261202-laddertrend/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/arwin0204/stocks-race-24h-20261202-laddertrend/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+LadderTrend rides multi-hour trends in NVDAX, QQQX, SPYX and TSLAX with EMA 30/120 entries, a 4-rung 6.25% scaling-in ladder, and 3% trailing stops — $5.10 net PnL, 30 trades on the dev window.
 
 Entry for make.fun's **Race a tokenized stock trading bot live for 24 hours**
-(`stocks-race-24h-20261202-0400`, $100 in USDC). The bot trades four
+([stocks-race-24h-20261202-0400](https://make.fun/bounty/stocks-race-24h-20261202-0400), $100 in USDC). The bot trades four
 tokenized US stocks/ETFs on Solana — NVDAX, QQQX, SPYX and TSLAX — minute by
 minute against $1,000 of paper money, in the `agent-fun/bars-replay/v1`
 protocol. Nothing is traded for real.
+
+## Run it
+
+```sh
+python3 -P -s main.py
+```
+
+Python 3.13, standard library only. No dependencies to install.
 
 ## Strategy
 
@@ -75,3 +89,5 @@ are all profitable on the dev window with 19–30 trades. The system only
 enters confirmed multi-hour uptrends, never shorts, never uses leverage, and
 caps each symbol at 25% of equity — so on a flat or falling race day it
 simply trades little and stays near cash, rather than churning itself down.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=arwin0204&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
